@@ -18,7 +18,7 @@ SHELL_ENV = "zsh · linux"
 ROOT = Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "assets"
 
-FONT_MONO = '"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace'
+FONT_MONO = '"Fira Code", "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace'
 
 THEMES = {
     "light": {
