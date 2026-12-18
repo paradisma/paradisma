@@ -318,15 +318,13 @@ def write_readme(top_repos: list[dict]) -> None:
         rows_list = []
         for i in range(0, len(cards_md), 2):
             pair = cards_md[i : i + 2]
-            rows_list.append("  " + "&nbsp;&nbsp;".join(pair) + "<br>")
+            rows_list.append("&nbsp;&nbsp;".join(pair) + "<br>")
         rows_html = "\n".join(rows_list)
 
         projects_block = f"""
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-work-dark.svg"><img src="assets/sec-work-light.svg" alt="Flagship Repositories" width="846"></picture>
 
-<p align="left">
 {rows_html}
-</p>
 """
 
     btn1 = f'<a href="https://github.com/{USERNAME}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg"><img src="assets/btn-github-light.svg" alt="GitHub @{USERNAME}" height="30"></picture></a>'
@@ -336,11 +334,7 @@ def write_readme(top_repos: list[dict]) -> None:
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="{USERNAME} — Retro CRT Terminal TUI Profile" width="846"></picture>
 
-<br><br>
-
-<p align="left">
-  {btn1}&nbsp;&nbsp;{btn2}
-</p>
+{btn1}&nbsp;&nbsp;{btn2}
 {projects_block}
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-activity-dark.svg"><img src="assets/sec-activity-light.svg" alt="Contribution Activity" width="846"></picture>
 
